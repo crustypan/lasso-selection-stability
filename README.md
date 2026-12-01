@@ -82,7 +82,7 @@ On 6,000 held-out customers, L1 logistic regression achieved a mean log loss of 
 - [English research report](docs/report.md) — theory, simulation estimates, uncertainty, robustness and the credit application.
 - [Design and discussion audit](docs/research-audit.md) — how each design choice answers the question, which alternative explanations survived, and the statistical and computational skills involved.
 - [Original protocol](docs/protocol.md) · [Pilot review](docs/pilot.md) · [Frozen settings](config/frozen.json) · [Post-formal interpretation checks](docs/interpretation-checks.md).
-- [Derivation and fitted-coefficient check](docs/mechanism.md) · [Computational verification](docs/review.md) · [Application CV wording](docs/cv-drafts.md).
+- [Derivation and fitted-coefficient check](docs/mechanism.md) · [Computational verification](docs/review.md).
 
 ## Reproduce
 
