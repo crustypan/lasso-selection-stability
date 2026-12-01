@@ -53,7 +53,9 @@ Figure 1 shows that two Lasso fits can have similar prediction errors and still 
 
 ## Real-data check: Credit card default
 
-We used six months of bills, repayment amounts, and repayment status from [30,000 credit card customers in Taiwan](https://doi.org/10.24432/C55S3H) to predict default and see how the selected predictors changed when we trained on different customers.
+After the simulations, we used real credit card records to see whether the predictors selected by a model also changed across training samples. We used I-Cheng Yeh’s *Default of Credit Card Clients* dataset from the UCI Machine Learning Repository, which contains records for 30,000 credit card customers in Taiwan. We predicted default using six months of bills, repayment amounts, and repayment status. The observed default outcomes let us evaluate prediction error on held-out customers. [UCI dataset](https://doi.org/10.24432/C55S3H)
+
+On 6,000 held-out customers, L1 logistic regression achieved a mean log loss of 0.4442. Predicting the training sample’s default rate for everyone gave 0.5284. Lower log loss means the fitted model’s default probabilities performed better on the held-out customers than that baseline. Every L1 fit used repayment status, and the months selected for repayment status differed in 85 of 100 training pairs. We assessed recovery of known true predictors in the simulations. [Pilot calibration](docs/pilot.md) · [Credit results and coding sensitivity](docs/report.md#credit-default-on-held-out-customers)
 
 ![Credit default results. Mean test log loss was 0.4442 for L1 logistic regression and 0.5284 for the baseline. Both fits used repayment status in all 100 training pairs, and the selected months differed in 85 pairs.](results/formal/credit/credit_default_summary.svg)
 
