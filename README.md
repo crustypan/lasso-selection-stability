@@ -34,7 +34,7 @@ Start with the first row. When the predictors were independent, **88 of 200 pair
 
 ![Joint and conditional proportions with exact counts, plus median prediction error and mean selection overlap](results/formal/main/simulation.png)
 
-*Figure 1.* In the top four panels, points show proportions of training pairs and horizontal bars show 95% Wilson intervals. The upper row uses 80 observations per training sample and the next uses 240. Within-group correlation is on the vertical axis. The bottom four panels put correlation on the horizontal axis. They show median population RMSE (the dotted line at 1 is the error of the true regression function) and mean Jaccard overlap (solid lines compare variables and dashed lines compare groups). [Complete condition table, including the two original controls](results/formal/condition_summary.md)
+*Figure 1.* Horizontal bars show 95% Wilson confidence intervals. The dotted line marks the RMSE of the true regression function (1). Solid and dashed curves show mean Jaccard overlap for variables and groups, respectively. [Complete condition table](results/formal/condition_summary.md)
 
 ## What explains the disagreement?
 
