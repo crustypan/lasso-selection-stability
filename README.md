@@ -75,7 +75,7 @@ On 6,000 held-out customers, L1 logistic regression achieved a mean log loss of 
 
 **Outlook.** Elastic Net showed higher variable overlap in the reported comparison, and it also selected more variables. Only one pair in our main simulation and original controls met the rule for comparing the methods at similar model sizes and prediction errors. A follow-up study could tune both methods across a range of target model sizes, then compare selection stability where their predictive performance is similar.
 
-**What I learned.** When stronger within-group correlation coincided with more substitutions, I asked whether the change came from groups containing a true predictor or from the other groups. That question led to two follow-up simulations that changed the correlation in one type of group at a time. Designing those comparisons taught me to ask what the current experiment can distinguish and what needs a separate test. In graduate study, I want to learn how to quantify uncertainty about which variables a model selects, especially when several predictors carry similar information.
+**What I learned.** When stronger within-group correlation coincided with more substitutions, I asked whether the change came from groups containing a true predictor or from the other groups. That question led to two follow-up simulations that changed the correlation in one type of group at a time. Designing those comparisons taught me to ask what the current experiment can distinguish and what needs a separate test. In graduate study, I want to build a stronger foundation in statistical modeling and inference, especially in understanding how modeling choices affect the conclusions we draw from data.
 
 ## Report and supporting material
 
