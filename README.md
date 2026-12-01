@@ -36,9 +36,9 @@ Start with the first row. When the predictors were independent, **88 of 200 pair
 
 *Figure 1.* Horizontal bars show 95% Wilson confidence intervals. The dotted line marks the RMSE of the true regression function (1). Solid and dashed curves show mean Jaccard overlap for variables and groups, respectively. [Complete condition table](results/formal/condition_summary.md)
 
-## What explains the disagreement?
+## Why do paired Lasso fits select different variables?
 
-Figure 1 shows how often the variable lists disagreed. To understand where those differences came from, we ran two follow-up simulations. We set within-group correlation to 0.99 either in the three groups containing a true predictor (signal groups) or in the other 21 groups (null groups).
+Figure 1 shows that two Lasso fits can have similar prediction errors and still select different variables. To see where those differences came from, we ran two follow-up simulations. We set the within-group correlation to 0.99 in either the three groups containing a true predictor (signal groups) or the other 21 groups (null groups).
 
 - **High correlation only in signal groups.** In **252 of 588** signal-group comparisons where both Lasso fits selected at least one variable from the group, the selected members had no overlap. Strong correlation within the signal groups was enough to produce frequent substitutions in this simulation. There were 588 comparisons because 196 of the 200 training pairs passed the convergence rule and each valid pair contributed three signal groups.
 - **High correlation only in null groups.** There were **0 of 600** complete substitutions within signal groups, yet **111 of 112** pairs with close errors still had low overall variable overlap. In this setting, the two lists could differ substantially without a complete swap in any signal group. The right panel shows that more of the differing variables came from null groups than from signal groups.
