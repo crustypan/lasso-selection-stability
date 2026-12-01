@@ -69,6 +69,14 @@ On 6,000 held-out customers, L1 logistic regression achieved a mean log loss of 
 
 **Why add two more controls?** In the original runs, complete substitutions jumped from 5 of 600 signal-group comparisons at correlation 0.90 to 244 of 600 at 0.99. Since correlation had changed in all 24 groups at once, I requested two follow-up simulations that changed correlation in one type of group at a time. This let us test whether strong correlation in the signal groups was sufficient to reproduce frequent substitutions. We report it as exploratory because the original results prompted the decision. [Follow-up plan](docs/exploratory-plan.md) · [Control results](docs/report.md#exploratory-controls-at-correlation-099)
 
+## Conclusion, outlook, and reflection
+
+**Conclusion.** Similar prediction errors can coexist with very different sets of selected variables. In the simulation with strongly correlated predictors, Lasso consistently picked variables from the same signal groups, and the exact predictors it selected often changed after retraining. Prediction error, agreement on individual variables, and agreement on groups each answer a different question about a fitted model.
+
+**Outlook.** Elastic Net showed higher variable overlap in the reported comparison, and it also selected more variables. Only one pair in our main simulation and original controls met the rule for comparing the methods at similar model sizes and prediction errors. A follow-up study could tune both methods across a range of target model sizes, then compare selection stability where their predictive performance is similar.
+
+**What I learned.** When stronger within-group correlation coincided with more substitutions, I asked whether the change came from groups containing a true predictor or from the other groups. That question led to two follow-up simulations that changed the correlation in one type of group at a time. Designing those comparisons taught me to ask what the current experiment can distinguish and what needs a separate test. In graduate study, I want to learn how to quantify uncertainty about which variables a model selects, especially when several predictors carry similar information.
+
 ## Report and supporting material
 
 - [English research report](docs/report.md) — theory, simulation estimates, uncertainty, robustness and the credit application.
