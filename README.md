@@ -36,7 +36,7 @@ Start with the first row. When the predictors were independent, **88 of 200 pair
 
 *Figure 1.* Horizontal bars show 95% Wilson confidence intervals. The dotted line marks the RMSE of the true regression function (1). Solid and dashed curves show mean Jaccard overlap for variables and groups, respectively. [Complete condition table](results/formal/condition_summary.md)
 
-# Discussion: Why do paired Lasso fits select different variables?
+## Discussion: Why do paired Lasso fits select different variables?
 
 Figure 1 shows that two Lasso fits can have similar prediction errors and still select different variables. To see where those differences came from, we ran two follow-up simulations. We set the within-group correlation to 0.99 in either the three groups containing a true predictor (signal groups) or the other 21 groups (null groups).
 
