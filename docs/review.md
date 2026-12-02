@@ -1,6 +1,6 @@
 # Completed research verification
 
-Junyang selected the question and authorized the frozen design. At his request, Codex completed the design check, figure review, robustness reruns, interpretation and final computational verification.
+Verification covered the study design, the counts plotted in Figure 1, and all six formal stages. A fresh run using the frozen configuration and the original seeds reproduced all 4,799 valid fit-pair records and the single convergence failure.
 
 ## Design and Figure 1
 
